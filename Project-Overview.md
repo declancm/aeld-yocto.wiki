@@ -43,4 +43,4 @@ declancm
 
 # Schedule Page
 
-N/A
+[Project Schedule](https://github.com/users/declancm/projects/1)
