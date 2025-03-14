@@ -1,6 +1,6 @@
 # Overview
 
-My goal is to create a Yocto image for a Raspberry Pi 5 that will stream video from a webcam to a web server. The project will be Dockerized to simplify dependency installation. My desire to learn more about Linux video pipelines and Yocto is the motivation behind this project.
+My goal is to create a Yocto image for a Raspberry Pi 5 that will stream video from a webcam and host it on a web server. The project will be Dockerized to simplify dependency installation. My desire to learn more about Linux video pipelines and Yocto is the motivation behind this project.
 
 ![image](https://github.com/user-attachments/assets/d5d551f8-68be-4a5f-8574-32e1bea76723)
 
