@@ -6,25 +6,30 @@ My goal is to create a Yocto image for a Raspberry Pi 5 that will stream video f
 
 # Target Build System
 
-I will use Yocto.
+Yocto (Dockerized).
 
 # Hardware Platform
 
 I will be using a Raspberry Pi 5 with a USB webcam.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+- [Raspberry Pi Yocto layer](https://github.com/agherzan/meta-raspberrypi)
+- [Docker](https://github.com/moby/moby)
 
 # Previously Discussed Content
 
 I will use the Yocto build scripts as reference.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+The build Dockerizing was material introduced in lectures but never covered in an assignment.
+
+The Linux video pipelines and web server hosting was not covered in lectures.
 
 # Shared Material
 
-N/A
+I will be referencing my project for assignment 6 (the Yocto project) https://github.com/cu-ecen-aeld/assignment-6-declancm.
 
 # Source Code Organization
 
@@ -33,7 +38,9 @@ The Yocto repository will be hosted here.
 Application code will be hosted at https://github.com/declancm/aeld-module.
 
 # Team project members:
-@declancm
+
+declancm
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+N/A
